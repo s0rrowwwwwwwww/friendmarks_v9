@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "friendpings",
+  "version": "${version}",
+  "name": "Friend Pings",
+  "description": "Метки, которые видят ваши друзья.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.friendpings.FriendPingsClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
